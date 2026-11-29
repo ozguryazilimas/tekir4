@@ -14,7 +14,7 @@
     <properties>
         <version.telve>${revision}${changelist}</version.telve>
         
-        <jasperreports.version>6.7.0</jasperreports.version>
+        <jasperreports.version>7.0.7</jasperreports.version>
         <version.maven-processor-plugin>3.3.3</version.maven-processor-plugin>
         <version.liquibase-maven-plugin>3.6.2</version.liquibase-maven-plugin>
         <version.hibernate-jpamodelgen>5.2.1.Final</version.hibernate-jpamodelgen>
