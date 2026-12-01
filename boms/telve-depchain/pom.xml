@@ -24,7 +24,7 @@
         <prettytime.version>4.0.0.Final</prettytime.version>
         
         <camel.version>2.25.4</camel.version>
-        <jasperreports.version>6.7.0</jasperreports.version>
+        <jasperreports.version>7.0.7</jasperreports.version>
         <jasperreports-fonts.version>6.0.0</jasperreports-fonts.version>
         
         <camunda.version>7.7.0</camunda.version>
